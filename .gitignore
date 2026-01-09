@@ -1,0 +1,13 @@
+# Data & models
+*.pth
+checkpoints/
+wandb/
+data/
+
+# Python
+__pycache__/
+.python-version
+*.pyc
+
+# macOS
+.DS_Store
